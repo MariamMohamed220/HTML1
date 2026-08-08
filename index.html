@@ -1,0 +1,129 @@
+<html >
+<head>
+  <title>HTML Ass 1</title>
+  <style>
+
+    h1 {
+      color: #ff4136;
+    }
+    fieldset {
+      border: 3px solid #ff4136;
+      background-color: #003366;
+      color: #ffffff;
+    }
+    legend {
+      color: #ffcc00;
+    }
+    button {
+      background-color: #ffcc00;
+      color: #001f3f;
+    }
+    table {
+      background-color: #003366;
+      color: #ffffff;
+    }
+    th {
+      background-color: #ff4136;
+      color: #ffffff;
+    }
+    tr:nth-child(even) {
+      background-color: #002244;
+    }
+    img {
+      width: 150px;
+    }
+  </style>
+</head>
+<body style="background-color: #001f3f;color: #ffd700;">
+
+  <h1 style="color: #ff4136;">HTML part one</h1>
+  <p>This page shows a simple layout using headings, paragraphs, images, buttons, and a table — all built with basic HTML elements.</p>
+
+  <fieldset style="border: 3px solid #ff36e4;background-color: #003366;color: #ffffff;">
+    <legend style="color: #ffcc00;">Wireless Headphones</legend>
+    <img src="./images/Wireless Headphones.jpg" alt="Product 1">
+    <p>High quality sound with comfortable ear cushions, perfect for daily use.</p>
+    <button>Buy Now</button>
+  </fieldset>
+
+  <br>
+
+  <fieldset style="border: 3px solid #e399d9;background-color: #003366;color: #ffffff;">
+    <legend>Smart Watch</legend>
+    <img src="./images/Smart Watch.jpg" alt="Product 2">
+    <p>Track your health and stay connected with notifications on your wrist.</p>
+    <button>Buy Now</button>
+  </fieldset>
+
+  <br>
+
+  <fieldset>
+    <legend>Bluetooth Speaker</legend>
+    <img src="./images/Bluetooth Speaker.jpg" alt="Product 3">
+    <p>Portable speaker with powerful bass, ideal for outdoor gatherings.</p>
+    <button>Buy Now</button>
+  </fieldset>
+
+  <br><br>
+
+  <h1>Customer Orders</h1>
+  <p>List of recent customer purchases</p>
+
+  <table border="1" cellpadding="20" cellspacing="0" style="width: 100%;" >
+    <thead>
+      <tr>
+        <th>Customer Name</th>
+        <th>Product</th>
+        <th>Price</th>
+        <th>Address</th>
+        <th>Product Image</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Ahmed Ali</td>
+        <td>Wireless Headphones</td>
+        <td>$45</td>
+        <td>12 Nile St, Cairo</td>
+        <td><img src="./images/Wireless Headphones.jpg" alt="Headphones"></td>
+      </tr>
+      <tr>
+        <td>Sara Mostafa</td>
+        <td>Smart Watch</td>
+        <td>$90</td>
+        <td>5 Tahrir Sq, Cairo</td>
+        <td><img src="./images/Smart Watch.jpg" alt="Watch"></td>
+      </tr>
+      <tr>
+        <td>Omar Khaled</td>
+        <td>Backpack</td>
+        <td>$30</td>
+        <td>21 Corniche Rd, Alexandria</td>
+        <td><img src="./images/Backpack.jpg" alt="Backpack"></td>
+      </tr>
+      <tr>
+        <td>Nour Adel</td>
+        <td>Bluetooth Speaker</td>
+        <td>$25</td>
+        <td>8 Gomhoria St, Giza</td>
+        <td><img src="./images/Bluetooth Speaker.jpg" alt="Speaker"></td>
+      </tr>
+      <tr>
+        <td>Youssef Samir</td>
+        <td>Laptop Stand</td>
+        <td>$18</td>
+        <td>3 Andalus St, Cairo</td>
+        <td><img src="./images/Laptop Stand.jpg" alt="Laptop Stand"></td>
+      </tr>
+    </tbody>
+    <tfoot>
+      <tr>
+        <td colspan="2"><strong>Total Orders: 5</strong></td>
+        <td><strong>$208</strong></td>
+        <td colspan="2"></td>
+      </tr>
+    </tfoot>
+  </table>
+
+</body>
+</html>
